@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { getHistory } from "../services/api";
-import PriceChart from "../components/PriceChart";
+import { getHistory } from "../../services/api";
+import PriceChart from "../PriceChart/PriceChart";
 
 const RANGES = ["7d", "30d", "90d"];
 
@@ -11,20 +11,25 @@ export default function Dashboard() {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    async function loadData() {
-      setLoading(true);
-      try {
-        const res = await getHistory(symbol, range);
-        setData(res.data);
-      } catch (e) {
-        console.error(e);
-      } finally {
-        setLoading(false);
+    const loadData = async () => {
+      const token = localStorage.getItem("token");
+
+      const res = await fetch("http://localhost:4000/api/portfolio/summary", {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+
+      if (!res.ok) {
+        throw new Error("Unauthorized or server error");
       }
-    }
+
+      const data = await res.json();
+      console.log(data);
+    };
 
     loadData();
-  }, [symbol, range]);
+  }, []);
 
   return (
     <div style={{ padding: 20 }}>
