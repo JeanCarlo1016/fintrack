@@ -1,0 +1,67 @@
+.navbar {
+    height: 64px;
+    padding: 0 2.5rem;
+    background: #ffffff;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    /* 👇 sombras arriba y abajo */
+    box-shadow:
+        0 -1px 6px rgba(0, 0, 0, 0.03),
+        0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+
+.nav-left {
+    font-size: 1.4rem;
+    font-weight: 700;
+
+    background: linear-gradient(90deg, #16a34a, #facc15);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    letter-spacing: 0.3px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    /* 👈 espacio entre links */
+}
+
+.nav-right a {
+    font-weight: 500;
+    text-decoration: none;
+    color: #374151;
+    transition: color 0.2s ease;
+}
+
+.nav-right a:hover {
+    background: linear-gradient(90deg, #16a34a, #facc15);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.btn-primary {
+    padding: 0.45rem 1rem;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-logout {
+    background: none;
+    border: none;
+    color: #dc2626;
+    cursor: pointer;
+    font-weight: 500;
+}

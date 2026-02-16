@@ -1,0 +1,125 @@
+/* =========================
+   VARIABLES
+========================= */
+
+:root {
+    --bg-dark: #171717;
+    --bg-darker: #252525;
+    --text-light: #ffffff;
+    --text-muted: #d3d3d3;
+
+    --glow-start: #00ff75;
+    --glow-end: #3700ff;
+
+    --radius-lg: 25px;
+    --radius-md: 8px;
+    --transition: 0.3s ease-in-out;
+}
+
+/* =========================
+   CARD
+========================= */
+
+/* Página completa */
+.auth-page {
+    margin-block-start: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* fondo claro elegante */
+}
+
+/* Card del formulario */
+.auth-card {
+    background: #ffffff;
+    color: #111;
+    width: 100%;
+    max-width: 420px;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.08),
+        0 4px 10px rgba(0, 0, 0, 0.04);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Hover elegante */
+.auth-card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.12),
+        0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card:hover h2 {
+    filter: brightness(1.05);
+}
+
+
+
+/* Título */
+.auth-card h2 {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+
+    background: linear-gradient(90deg, #22c55e, #facc15);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Inputs */
+.auth-card input {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 0.95rem;
+    color: #111;
+    background: #fff;
+}
+
+.auth-card input:focus {
+    outline: none;
+    border-color: #22c55e;
+    box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.2);
+}
+
+/* Botón */
+.auth-card button {
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 0.8rem;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    color: #111;
+    background: linear-gradient(90deg, #22c55e, #facc15);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.auth-card button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Texto inferior */
+.auth-card p {
+    margin-top: 1.2rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #374151;
+}
+
+.auth-card a {
+    font-weight: 600;
+    background: linear-gradient(90deg, #22c55e, #facc15);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
